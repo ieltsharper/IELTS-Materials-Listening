@@ -1,0 +1,86 @@
+@@ 1-9
+> Complete the notes below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+## Enquiry about bookcases
+Number of bookcases available – 2
+## Both bookcases:
+- Width: {1}
+- Made of: {2}
+## First bookcase:
+- Cost: {3}
+- Color: {4}
+- Number of shelves: six (four are {5})
+## Second bookcase:
+- Color: dark brown
+- Other features: almost 80 years old, has a {6} at the bottom, and has glass {7}
+- Cost: {8}
+## Details of seller
+- Name: Mrs {9}
+- Address: 41 Oak Rise, Stanton
+
+@@ 10-10
+> Choose the correct letter A, B or C.
+10. Which map shows the correct location of the seller’s house?
+!img 85-1-1.png
+
+@@ 11-13
+> Complete the summary below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+# Charity art sale
+The paintings will be displayed in the Star Gallery and in a nearby {11} The sale of pictures will begin at {12} on Thursday, and there will be refreshments beforehand. The money raised will all be used to help {13} children in New Zealand and other countries.
+
+@@ 14-20
+> Complete the table below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+| Artist | Personal information | Type of painting |
+| Don Studley | • Daughter is recovering from a <br> problem with her back <br> • Self-taught artist | • Pictures of the {14} of <br> New Zealand |
+| James Chang | • Originally from Taiwan <br> • Had a number of {15} there | • {16} paintings <br> • Strong colors |
+| Natalie Stevens | • Has shown pictures in many countries <br> • Is an artist and a website {17} | • Soft colors, various media <br> • Mainly does {18} |
+| Christine Shin | • Lived in New Zealand for {19} <br> • Korean | • Paintings are based on {20} <br> • Watercolors of New Zealand <br> landscapes |
+
+@@ 21-25
+What instructions were the students give about their project?
+A they must do this
+B they can do this if they want to
+C they cannot do this
+> Write the correct letter A, B or C next to questions 21-25.
+Choose a writer from a list provided {21}
+Get biographical information from the internet {22}
+Study a collection of poems {23}
+Make a one hour video {24}
+Refer to key facts in the writer’s life {25}
+
+@@ 26-30
+> Complete the notes below. Write NO MORE THAN THREE WORDS for each answer.
+## Other requirements for the project
+- Extract chosen from the author’s work must reflect the {26} (… and …)of the author.
+- Students must find sound effects and {27} to match the texts they choose.
+- Students must use a {28} of computer software programs to make the video.
+- Students must include information about the {29} of all material
+## Criteria for assessment
+- Completion of all components – 25%
+- {30} (must represent essence of author’s work) – 50%
+- Artistic and technical design of video – 25%
+
+@@ 31-33
+> Choose the correct letter A, B or C.
+31. ‘Extremophiles’ are life forms that can live in
+A isolated areas
+B hostile conditions
+C new habitats
+32. The researchers think that some of the organisms they found in Antarctica are
+A new species
+B ancient colonies
+C types of insects
+33. The researchers were the first people to find life forms in the Antarctica
+A in the soil
+B under the rock surface
+C on the rocks
+
+@@ 34-40
+> Complete the notes below. Write ONE WORDS for each answer.
+## How the extremophiles survive
+Access to the sun’s heat can create a {34} for some organisms.
+The deeper the soil, the higher the {35} of salt.
+Salt can protect organisms against the effects of {36} even at very low temperatures.
+All living things must have access to {37} water.
+Salt plays a part in the process of {38} which prevents freezing.
+The environment of {39} is similar to the dry valleys of Antarctica.
+This research may provide evidence of the existence of extraterrestrial life forms and their possible {40} on other planets.

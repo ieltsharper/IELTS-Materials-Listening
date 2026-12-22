@@ -1,0 +1,84 @@
+@@ 1-6
+> Complete the table below. Write ONE WORD ONLY.
+|  | Name of new tenant - Anders | ^^ |
+|  | Good points about him | Bad points about him |
+| Behavior | He is {1} | He is {2} |
+| His friends | His friends visit {3} | They {4} |
+| Other | He pays rent {5} | He does not {6} |
+
+@@ 7-10
+> Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.
+## Issues to discuss
+Communication: {7}
+Friends: {8}
+Cigarettes: {9}
+Cleaning: must {10}
+
+@@ 11-17
+> Complete the sentences below. Write ONE WORD ONLY for each answer.
+It is important for everyone to know simple first aid {11}
+After an accident, one must firstly be aware of {12}
+After that, the first aider must {13}
+Clearing of airways may not happen when patients are {14}
+The mouth must be checked for {15}
+CPR must be done if breathing is absent or {16}
+CPR must be done up to the arrival of {17}
+
+@@ 18-20
+> Choose THREE answers from the list, and write correct letter A-G next to questions 18-20.
+Which THREE pieces of advice does the first-aid office say are most important?
+A have proper equipment
+B give regular first-aid training
+C have a safety officer
+D instill safe behavior
+E put posters on walls
+F have safety meetings
+G have first-aid boxes
+
+@@ 21-25
+> Choose the correct letter A, B or C.
+21. Nicole received the best information from
+A staff
+B students
+C cleaners
+22. The product used most wastefully was
+A copying paper
+B plastic
+C paper plates and cups
+23. The proportion of interviewed people who expressed concern over waste was
+A 30%
+B 45%
+C 55%
+24. The proportion who claim they take action over this problem was
+A 10%
+B one third
+C one half
+25. Nicole thinks many people do nothing because they are
+A lazy
+B uncaring
+C uninformed
+
+@@ 26-30
+> Complete the flow chart below. Write ONE WORD ONLY for each answer.
+!img 86-2-1.png
+
+@@ 31-33
+> Choose the correct letter A, B or C.
+31. Society cannot
+A find more coal and oil
+B reduce more carbon dioxide
+C take carbon dioxide from power stations
+32. Turning carbon dioxide into a solid
+A is slow but practical
+B can be made faster
+C cannot happen naturally
+33. Sea water
+A has lots of carbon acid
+B has closely connected types of life
+C is highly acidic
+
+@@ 34-40
+> Complete the table below. Write NO MORE THAN TWO WORDS AND/ OR A NUMBER for each answer.
+| Three Problems of Geo-sequestration | ^^ | ^^ |
+| Risk of leaks | Cost | {34} still not <br> proven |
+| Gas would become <br> {35} <br> Risk of widespread {36} | Expensive, particularly the <br> {37} <br> Price of electricity could <br> {38} | Needs {39} more of <br> the energy <br> Release of more Sulphur, ash and <br> {40} |

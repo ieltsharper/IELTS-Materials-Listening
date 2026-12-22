@@ -1,0 +1,108 @@
+@@ 1-2
+> Choose the correct letter A, B or C.
+1. Where do they plan to travel?
+A the coast
+B the mountains
+C Sydney
+D the desert
+2. Where do they plan to stay during the holiday?
+A a motel
+B a hotel
+C a youth hostel
+D a holiday house
+
+@@ 3-3
+> Choose THREE letters A-E.
+What will they take with them?
+A mosquito net
+B insect repellent
+C think coats
+D medicines
+E binoculars
+F a camera
+Type the three letters: {3}
+
+@@ 4-5
+> Choose the correct letter A-D or A-C.
+4. How much money do they need for the tour?
+A $480
+B $490
+C $500
+D $300
+5. How will they pay the house fee?
+A with the traveler’s cheque
+B with the credit card
+C with the saving card
+
+@@ 6-10
+> Answer the following questions with NO MORE THAN THREE WORDS for each answer.
+6. When will they depart for the holiday?
+7. Where is the place they are going to stay located?
+8. Why do many tourists go to this place?
+Which TWO things in the bushes should they be careful about?
+{9}
+{10}
+
+@@ 11-13
+> Fill in the blanks with NO MORE THAN THREE WORDS for each answer.
+## Facts about Brisbane
+Besides sunny cafes, Brisbane also offers artistic atmosphere with many {11} (… and …) Being established in {12}, Brisbane has become the third biggest city.
+In 1988, Brisbane held the {13}
+
+@@ 14-16
+> Fill in the table with NO MORE THAN THREE WORDS for each answer.
+| Activities in Brisbane | ^^ |
+| April | {14} festival |
+| August | Film festival |
+| September and October | Outdoor festival of {15} |
+| January | Cockroach {16} |
+
+@@ 17-20
+> Fill in the table with NO MORE THAN THREE WORDS for each answer.
+| Scenic spots in Brisbane | ^^ |
+| Areas | Spotlights |
+| From city centre to South Bank | Paths, beach and {17} |
+| The Lone Pine Koala Sanctuary | To {18} koalas (… or …) kangaroos |
+| Mountain Coot-tha | Hiking trails and gardens |
+| Brisbane River | {19} |
+| Brisbane Forest Part | Great for {20} (… and …) |
+
+@@ 21-23
+> Choose the correct letter A, B or C.
+21. What does George have to do next?
+A get the results of the survey back
+B draw the results of the survey
+C make some conclusions
+22. What is Anna’s market research project on?
+A violence on television
+B transportation in the city
+C the history of transportation
+23. What did the results of George’s survey show?
+A everyone thinks there is too much violence on TV
+B most people think there is too much violence on TV
+C there is no real agreement on the amount of violence
+
+@@ 24-26
+> Complete the summary. Write NO MORE THAN THREE WORDS for each answer.
+Children might see the heroes of violent films as {24}
+So most people think that violent programs should only be shown after 10 pm.
+However, there is a {25} who feel that violent films should be banned.
+Although new broadcasts are violent, people felt they should not be banned as they are {26}
+
+@@ 27-30
+> Write the answer using NO MORE THAN THREE WORDS AND/ OR A NUMBER.
+27. How many questionnaires did George get back?
+28. Anna says George’s survey does not represent?
+29. Where is Anna going to interview her respondents?
+30. What is the best type of questions for a good questionnaire?
+
+@@ 31-40
+> Fill in the summary of the lecture with NO MORE THAN THREE WORDS for each answer.
+# Adventure Classes
+A particular program: combine {31} and real life exploration
+Purpose: make students aware of international communication and {32}
+| Type of class | Australia short program | African safari program | Sea education <br> association |
+| Course contents | In Cairns: classes on <br> {33} protection <br> A {34} of <br> Queensland | Professors teach <br> {36} <br> Learn African cultures <br> through trips | Combine {39} <br> and instruction in sailing |
+| Highlight | Tour to Great Barrier Reef | 3 or 4 safaris – students <br> {37} outside for 6 <br> days | Every participant <br> {40} and <br> navigates the ship in turn |
+| Credit | {35} semester <br> credits | 8 college credits |  |
+| Tuition fee | $ 1,950 | $ {38} | $ 3,600 |

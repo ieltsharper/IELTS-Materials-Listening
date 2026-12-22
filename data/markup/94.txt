@@ -1,0 +1,89 @@
+@@ 1-6
+> Label the floor plan below. Choose FIVE answers from the floor plan and write the correct letters A-I next to questions 1-6.
+!img 94-1-1.png
+children’s play centre {1}
+hairdresser {2}
+toy store {3}
+toilets {4}
+phone kiosk {5}
+elevator {6}
+
+@@ 7-10
+> Answer the questions below. Write NO MORE THAN TWO WORDS AND/ OR A NUMBER for each answer.
+7. How much does it cost to leave your car in the car park for four hours?
+8. What is the minimum age for children at the children’s play centre?
+9. Which level is the food court located on?
+10. What is located on the top floor of the building?
+
+@@ 11-20
+> Complete the notes below. Write NO MORE THAN TWO WORDS AND/ OR A NUMBER for each answer.
+## The agency
+- Contented Homes agency began in {11}
+- Agency does most work using the {12}
+## How the system operates
+- Minimum time period for housesitting is {13}
+- Housesitters do not pay {14}
+- Homeowners check {15} of housesitters
+- Housesitters have fewer {16} than normal tenants
+## Advantages of having housesitters
+- Prevent {17}
+- Take care of your {18} (… and …)
+## Charges
+- Agency charges housesitters {19} to register
+- Agency recommends that homeowners organize {20}
+
+@@ 21-25
+Where did a majority of the nationalities listed below settle?
+> Choose your answers from the list and write correct letters A-C next to questions 21-25.
+A Melbourne
+B Sydney
+C Other places in Australia
+British {21}
+Chinese {22}
+Lebanese {23}
+Malaysians {24}
+New Zealanders {25}
+
+@@ 26-30
+> Choose the correct letter A, B or C.
+26. Most migrants chose where to live based on
+A employment
+B community
+C real estate
+27. There is a trend for people born in Australia to leave Sydney
+A because it is becoming too busy and crowded
+B due to the inadequate infrastructure
+C so they can have more money in retirement
+28. Among people who recently migrated to Australia, the percentage who settled in Sydney and Melbourne was
+A 40%
+B 50%
+C 60%
+29. The government is considering encouraging migrants to settle in other areas by
+A offering tax incentive to employers
+B making it easier for farmers to migrate
+C employing people outside Sydney and Melbourne
+30. The number of migrants living in Sydney is likely to be
+A higher than the statistics indicate
+B lower than the statistics indicate
+C the same as the statistics indicate
+
+@@ 31-37
+> Complete the table below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+| Product | Traditional source | Advantages of using hemp |
+| Paper | Wood | • Ready to harvest in {31} <br> • No need for {32} |
+| Clothing | Cotton | • Need less {33}, fertilizer and <br> pesticides <br> • Provides better protection for people against <br> {34} |
+| Lamps | {35} | • Causes less smell |
+| Cars | Metal | • Is {36} <br> • Decomposes sooner |
+| Fuel | Petrol | • Causes less {37} |
+
+@@ 38-40
+> Complete the summary below. Choose your answers from the box and write correct letter A-G next to questions 38-40.
+A dry
+B cheese
+C flour
+D long-lasting
+E non-toxic
+F shady
+G versatile
+Hemp can be a source of foods and health products. It can produce {38} containing a higher level of protein. It has many applications in the home. Pain made from hemp is {39} Hemp grows well under {40} conditions. It is an environmentally friendly solution to many problems.
+

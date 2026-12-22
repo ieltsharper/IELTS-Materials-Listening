@@ -1,0 +1,115 @@
+@@ 1-2
+> Choose the correct letter A, B or C.
+1. In the lobby of the library George saw
+A a group playing music
+B a display of instruments
+C a video about the festival
+2. George wants to sit at the back so they can
+A see well
+B hear clearly
+C pay less
+
+@@ 3-10
+> Complete the form below. Write NO MORE THAN TWO WORDS OR A NUMBER.
+| SUMMER MUSIC FESTIVAL BOOKING FORM | ^^ | ^^ | ^^ |
+| NAME: George O’Neill | ^^ | ^^ | ^^ |
+| ADDRESS: {3},Westsea | ^^ | ^^ | ^^ |
+| POSTCODE: {4} | ^^ | ^^ | ^^ |
+| TELEPHONE: {5} | ^^ | ^^ | ^^ |
+| Date | Event | Price per ticket | No. of <br> tickets |
+| 5 June | Instrumental Group – Guitarrini | £7.50 | 2 |
+| 17 June | Singe(price includes {6} in the garden) | £6 | 2 |
+| 22 June | {7} (Anna Ventura) | £7 | 1 |
+| 23 June | Spanish Dance and Guitar Concert | £ {8} | {9} |
+| NB Children/ students/ senior citizens have {10} discount on all tickets. | ^^ | ^^ | ^^ |
+
+@@ 11-15
+> Complete the sentences below. Write NO MORE THAN TWO WORDS OR A NUMBER.
+## THE DINOSAUR MUSEUM
+The museum closes at {11} p.m. on Mondays.
+The museum is not open on {12}
+School groups are met by tour guides in the {13}
+The whole visit takes 90 minutes, including {14} minutes for the guided tour.
+There are {15} behind the museum where students can have lunch.
+
+@@ 16-18
+> Choose THREE letter A-G.
+Which THREE things can students have with them in the museum?
+A food
+B water
+C cameras
+D books
+E bags
+F pens
+G worksheets
+
+@@ 19-20
+> Choose TWO letters A-E.
+Which TWO activities can students do after the tour at present?
+A build model dinosaurs
+B watch films
+C draw dinosaurs
+D find dinosaur eggs
+E play computer games
+
+@@ 21-24
+> Choose the correct letter A, B or C.
+# Field Trip Proposal
+21. The tutor thinks that Sandra’s proposal
+A should be re-ordered in some parts
+B needs a contents page
+C ought to include more information
+22. The proposal would be easier to follow if Sandra
+A inserted subheadings
+B used more paragraphs
+C shortened her sentences
+23. What was the problem with the formatting on Sandra’s proposal?
+A Separate points were not clearly identified
+B The headings were not always clear
+C Page numbering was not used in an appropriate way
+24. Sandra became interested in visiting the Navajo National Park through
+A articles she read
+B movies she saw as a child
+C photographs she found on the internet
+
+@@ 25-27
+> Choose THREE letters A-G.
+Which THREE topics does Sandra agree to include in the proposal?
+A climate change
+B field trip activities
+C geographical features
+D impact of tourism
+E myths and legends
+F plant and animal life
+G social history
+
+@@ 28-30
+> Complete the sentences below. Write ONE WORD OR A NUMBER.
+The tribal park covers {28} hectares.
+Sandra suggests that they share the {29} for transport.
+She says they could also explore the local {30}
+
+@@ 31-40
+> Complete the notes below. Write ONE WORD ONLY.
+Studying geography helps us to understand:
+- The effects of different processes on the {31} of the Earth
+- The dynamic between {32} and population
+Two main branches of study:
+- Physical features
+- Human lifestyles and their {33}
+Specific study areas:
+- Biophysical, topographic, political, social, economic, historical and {34} geography and also cartography
+Key point:
+- Geography helps us to understand our surroundings and the associated {35}
+## What do the geographers do?
+- Find data e.g. conduct censuses, collect information in the form of {36} using computer and satellite technology
+- Analyse data – identify {37} e.g. cause and effect
+- Publish findings in the form of:
+-- Maps
+-- Easy to carry
+-- Can show physical features of large and small areas
+-- But a two-dimensional map will always have some {38}
+-- Aerial photos
+-- Can show vegetation problems {39} density, ocean, floor etc.
+-- Landsat pictures sent to receiving stations
+-- Used for monitoring {40} conditions etc.

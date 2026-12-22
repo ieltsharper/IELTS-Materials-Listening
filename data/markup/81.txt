@@ -1,0 +1,91 @@
+@@ 1-5
+> Choose the correct letter A, B or C.
+1. What did Nadia buy at the bookshop?
+A newspaper
+B novel
+C crossword puzzles
+2. Thomas is interested in the play about
+A a hunter
+B a pirate
+C a doctor
+3. The couple in the bookshop were discussing
+A a funny play
+B a smooth play
+C a boring play
+4. How does Nadia want her coffee?
+A sweet and black
+B with milk
+C black with no sugar
+5. What kind of muffin does Nadia want?
+A plain
+B berry
+C chocolate
+
+@@ 6-10
+How likely are Thomas and Nadia to visit the following attractions?
+> Write the correct letter A, B or C next to questions 6-10.
+A they will definitely visit
+B they might visit
+C they will not visit
+the Tower of London {6}
+the Wheel {7}
+Westminster {8}
+the British Museum {9}
+Buckingham Palace {10}
+
+@@ 11-15
+> Answer the questions below. Write NO MORE THAN TWO WORDS AND/ OR A NUMBER for each answer.
+11. What time does the museum open on Thursday morning?
+12. How much does it cost to hire a multi-media guide?
+13. Where should visitors leave their coats and bags?
+14. How much does it cost to leave a package there?
+15. Where can visitors buy a cup of tea?
+
+@@ 16-20
+> Label the plan below. Write NO MORE THAN TWO WORDS for each answer.
+!img 81-2-1.png
+
+@@ 21-30
+> Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.
+# Research Methodology
+- Use scientific method based on empirical evidence (= {21})
+- Find a research problem or question
+-- a commonly held belief e.g. lack of sleep has negative impact on {22}
+-- Review the literature
+-- an everyday problem e.g. research different memorization {23}
+- Define your variables
+- Develop a hypothesis
+- Conduct {24} research
+-- Books, journals, online databases and websites
+-- Make notes and create {25}
+- Select an experimental design
+-- Pre-experimental = experimental group only
+-- Quasi-experimental = include control group but not random
+-- True experimental = both kinds of groups + random
+- Standardize your {26}
+-- Compare like with like
+- Choose your participants
+- Use different {27}
+-- Random sample – sample from same group
+-- Stratified random sample – select from subsets with different {28}
+- Conduct tests and collect data
+- Analyse the results
+-- Use {29} methods (to be covered next week)
+- Write up and communicate results
+-- {30} (… and …)of paper is important; tips for writing (to be covered in next two weeks)
+
+@@ 31-34
+> Complete the table below. Write ONE WORD AND/ OR A NUMBER only.
+| Cereal | MMT |
+| {31} | 600 |
+| {32} | 560 |
+| Coarse grain | {33} |
+| Cereal grown for {34} | 300 |
+
+@@ 35-39
+> Complete the summary below. Write NO MORE THAN TWO WORDS for each answer.
+Rice gives more {35} per hectare than other cereal crops and production has increased over 100% in recent years because of better yields. Land area has only increased by 30% due to the need for wet land so availability of land is quite limited by {36} type and {37} supply. The dry- land variety gives poorer yields and poorer {38} No weed killers have been developed yet that do not harm the main crop. Heavy machines are unable to work in paddy fields so most rice is still grown {39}
+
+@@ 40-40
+> Complete the diagram below. Write ONE WORD ONLY for each answer.
+!img 81-3-1.png

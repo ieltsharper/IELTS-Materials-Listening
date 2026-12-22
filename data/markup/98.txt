@@ -1,0 +1,103 @@
+@@ 1-4
+> Choose the correct letter A, B or C.
+1. Which is the first recommended transportation by the man?
+A taxi
+B underground
+C coach
+2. What is the reason of the girl for not hiring a private car?
+A bad weather
+B having lost her driving licence
+C too expensive
+3. What is the minimum coach fare?
+A £12
+B £14
+C £16
+4. The disadvantage of taking a coach from airport is
+A unsafe
+B too many people
+C too long time
+
+@@ 5-10
+> Complete the notes below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+## Shuttle reservation
+Name: Echo Grey
+Age: 21
+Nationality: {5}
+Flight number: {6}
+Arrival time: 3.05 pm
+Heathrow airport terminal: {7}
+Seat reservation
+To: Cambridge
+Ticket: single and {8}
+Departure time: 16.10
+Fare: £18 including {9}
+Payment: American Express
+Credit card number: {10}
+
+@@ 11-18
+> Complete the table below. Write NO MORE THAN TWO WORDS AND/ OR A NUMBER for each answer.
+| Health centre | East centre | West centre |
+| Location | Near to {11} | Out of town |
+| Appointment system | Not bad | More {12} |
+| {13} | Modern | {14} |
+| Doctor resource | {15} doctors <br> Dr. Sam is good with children | 8 doctors <br> Dr. Jerry is good with {16} |
+| Home visit time | {17} | 10 am – 5 pm |
+| charge | £8 | {18} |
+
+@@ 19-20
+> Choose TWO letters A-E.
+Which TWO groups of patients get free medication from health centre?
+A children under 10
+B UK residents
+C overseas students
+D pregnant or retired patients
+E people over 70 years old
+
+@@ 21-30
+> Complete the table below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+| Orientation Schedule | ^^ |
+| Part 1: Campus tour | Monday <br> Meet at door of {21} at 9 am <br> Visit {22} in the afternoon <br> Computer centre: to get {23} <br> {24} apply for membership |
+| Part 2: Course Agreement | Wednesday <br> Meet at auditorium in {25} course coordinator course requirement <br> {26} and optional courses assessments: <br> {27} 80% <br> Assignment <br> {28} group work <br> Exam: open book |
+|  | Thursday |
+|  | Go to department office to: |
+|  | Get a {29} |
+|  | Hand in optional course form |
+| Part 3: | Friday: Time: 5 pm |
+| Welcome Party | Venue {30} on the third floor |
+
+@@ 31-31
+> Choose the correct letter A, B or C.
+31. How many species in oceans are there according to latest search?
+A 23,000
+B 230,000
+C 2,300,000
+
+@@ 32-34
+> Choose your answer from the box and write the letters A-E next to questions 32-34.
+A 2%
+B 10%
+C 20%
+D 50%
+E 5%
+Crustacean {32}
+Mollusk and fish {33}
+Species for environmental protection {34}
+
+@@ 35-36
+> Complete the notes below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+The main threats to marine life are:
+- Overfishing
+- {35}
+- Pollution
+Contaminations in enclosed area:
+- Chemicals
+- {36}
+- Pollution from dense coastal population
+
+@@ 37-40
+> Complete the notes below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+## ‘The census of marine life’ indicates:
+There are over {37} invasive species in the Mediterranean Sea.
+The area with {38} has a high rate of speciation
+The two countries, {39} have the most marine species in the world.
+There will be around {40} fish species in the world according to the survey.

@@ -1,0 +1,87 @@
+@@ 1-3
+> Complete the notes below. Write ONE WORD OR A NUMBER.
+## Notes of customer information
+Information source: found in the brochure
+Included services: {1} and accommodation
+Sydney arrival date: 15th of {2}
+Accommodation criteria: {3}
+
+@@ 4-6
+> Complete the form below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+## Booking information
+Room type: {4}
+Credit card holder: {5}
+Total cost for one night: {6}
+
+@@ 7-10
+> Complete the sentences below. Write NO MORE THAN TWO WORDS for each answer.
+The {7} is within walking distance of the accommodation.
+Hour customer books {8}
+Aboriginals stone carvings are in the {9}
+The Dreamtime can be experienced beneath the {10}
+
+@@ 11-15
+> Complete the sentences below. Write NO MORE THAN TWO WORDS for each answer.
+## Public service broadcast
+- Volunteers workers must be at least {11} years old.
+- Job applicants should not have {12}
+- Job applicants are asked to submit {13} and {14}
+- The employee will pay the expenses of {15} and phone calls.
+
+@@ 16-18
+> Complete the table below. Write NO MORE THAN TWO WORDS for each answer.
+| Type of people | Duties | Service time |
+| Wheelchair user | Drive them in volunteer’s {16} to <br> view nature | Tuesday |
+| The blind | Read books to them | {17} |
+| Disabled children | Take care of them on holiday | For one week in {18} |
+
+@@ 19-20
+> Write NO MORE THAN TWO WORDS AND/ OR A NUMBER for each answer.
+If you are willing to become a volunteer, here is some information to help:
+Contact person: Mary Smith
+Post office box: {19}
+Email address: {20}
+
+@@ 21-25
+> Complete the notes below. Write NO MORE THAN TWO WORDS AND/ OR A NUMBER for each answer.
+## Environmental change discussion
+- In south east Mexico, farmers did too much {21} so the environment has been destroyed
+- According to Dick, vegetation problems caused {22}
+- A back issue of periodical reported interviews with {23}
+- According to one of the articles in periodical, land {24} show it is very tough for the plant growth there
+- In the past 10 years, almost {25} kilometers of forest has disappeared
+
+@@ 26-30
+> Complete the notes below. Write ONE WORD AND/ OR A NUMBER for each answer.
+‘Growing Area’ is about {26} kilometers
+Scientists have taken {27} of the soil in the Yucatan.
+The university’s own geology department has also analysed the {28} at the site.
+The {29} in Dr. Horst’s books are very useful and worth studying.
+The student needs a {30} to do presentation.
+
+@@ 31-32
+> Choose the correct letter A, B or C.
+31. Bees that help with pollination benefit flowers and
+A female plants
+B pollen
+C fruit trees
+32. Bees produce wax that can be made into candles and
+A honey
+B polish
+C pollen
+
+@@ 33-35
+> Complete the sentences below. Write NO MORE THAN TWO WORDS for each answer.
+Dragonflies eat {33}
+Insects in summer can be harmful because they can carry such deadly diseases as malaria, yellow fever, and {34}
+Harmful insects may destroy crops, clothes, furniture and even the {35}
+
+@@ 36-40
+> Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.
+## How to kill bad insects
+## Chemical method
+These solutions to insect problems are often not worthwhile because: a) They are effective on a {36} b) They can bring harm to {37} c) Insects become {38} to the chemicals quickly
+## Biological methods
+These methods are {39} than chemical methods of eliminating harmful insects.
+## Breeding control method
+In order to control the breeding of insects, one needs to understand the insects’ {40}

@@ -1,0 +1,108 @@
+@@ 1-5
+> Complete the sentences below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+Louise needs a bus pass for zones 1 to 3
+Louise’s last bus pass began {1} ago.
+Louise now wants to be contacted by {2}
+Unlike her previous bus pass, Louise’s new one will have a {3} on it.
+The new bus pass has gone up in price by {4}
+Louise has to put her {5} on her bus pass to make it valid.
+
+@@ 6-8
+Which bus stop matches each location?
+> Choose your answers from the box and write the correct letter A-H next to questions 6-8.
+## BUS STOPS
+Bus Stop Q {6}
+Bus Stop G {7}
+Bus Stop A {8}
+## Locations
+A West Gate Shopping Centre
+B West Howe
+C The University
+D The Town Centre Post Office
+E The Town Hall
+F The Hospital
+G The Arrowdown Sports Centre
+H The Cinema
+
+@@ 9-10
+> Choose TWO letters A-E.
+Which TWO of the following will Louise get discounts on prices with her bus pass?
+A The cinema
+B Local train services
+C The local football club
+D The local theatre
+E The local museum
+
+@@ 11-15
+> Answer the questions below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+11. Which organization founded the adult education centre?
+12. How often is the teaching of the adult education centre’s teachers assessed?
+13. Where can all the lesson resources be found online?
+14. How long is one of the teachers’ weekly online tutorial sessions?
+15. At what time does the administration section in the Langdon Street close to the general public?
+
+@@ 16-20
+> Complete the notes below. Write NO MORE THAN THREE WORDS for each answer.
+| Courses | Notes |
+| Languages | • European languages and others <br> • For different abilities <br> • {16} available on the website |
+| Business | • Short 1-day courses or longer ones to gain a qualification <br> • Computer software, {17} search engine <br> optimization and website development <br> • Most popular courses <br> • Only 10 people a course so book quickly |
+| Photography and {18} | • How to get the most from your camera <br> • Basic to advanced courses – build up knowledge and learn about <br> your equipment |
+| Cooking | • Speciality or the popular introduction to cooking <br> • Basics and some more advanced topics covered <br> • Learn all about store cupboard ingredients <br> • Learn important techniques <br> • {19} for fast and fun cooking |
+| Creative writing | • Course run by studying practical exercises with discussion and <br> examples <br> • Given an insight to the creative process <br> • Hopeful writers can learn the {20} for creating <br> fiction |
+
+@@ 21-26
+> Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.
+| Survey on community benefits from the digital environment | ^^ | ^^ |
+| Topic <br> number | topic | Notes |
+| 1 | Perceptions of internet speed | {21} not dial-up |
+| 2 | Perceptions of affordability | Avoid questions related to travel to avoid creating <br> {22} in the answers |
+| 3 | Changing subscriptions and providers | Focus on locked in contracts and length of {23} |
+| 4 | Transparency regarding {24} | Very topical; Communication companies look for the best <br> {25} from a deal rather than their <br> customers’ financial well-being |
+| 5 | Mobile phones – users’ satisfaction with their <br> {26} | Topical again; other countries better than this country |
+
+@@ 27-28
+> Choose the correct letter A, B or C.
+27. When will the four students conduct their survey?
+A Wednesday afternoon
+B Friday afternoon
+C Saturday afternoon
+28. Where is the final decision to conduct the survey?
+A The town centre
+B The train station
+C The central shopping mall
+
+@@ 29-30
+> Complete the sentences below. Write NO MORE THAN TWO WORDS for each answer.
+Abbie suggests that the group meets the next day to collate the survey’s results and perform some {29} on them.
+Martin’s trip to the {30} prevents him meeting the others on Sunday evening.
+
+@@ 31-37
+> Complete the sentences below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+## Geothermal energy and Iceland
+- Geothermal energy is heat from the earth
+- Found underground sometimes shallow, sometimes deep (to the magma layer)
+- Most of the energy comes from the {31} of radioactive minerals
+- Iceland at the forefront of geothermal energy for heating and electricity production (currently it supplies 25% of the country’s electricity production)
+- 84% of energy use is from domestic renewable resources (66% is geothermal)
+- In the 20th century Iceland changed from a poor country to one with a high {32}
+- Iceland is on a geological fault line
+- The North American and Eurasian tectonic plates move at {33} cm annually
+- Creates a lot of volcanic activity and regular {34} (not usually dangerous)
+- Lots of volcanoes (more than 200) and hot springs
+- Approximately 30 volcanoes have erupted since Iceland was populated
+- Iceland’s geothermal energy from 2 types of hot water systems:
+1. High Temperature Fields
+-- Found in the {35} or nearby
+-- Usually at altitude
+-- The rock is young and permeable
+-- Groundwater is deep
+-- Shown at surface usually as {36}
+2. Low Temperature Fields
+-- Found usually in southwest Iceland
+-- Shown at surface usually as hot or boiling springs
+-- Flow rates from almost zero to 180 litres a second
+-- These fields are thought to be {37} (existing a few thousands years)
+
+@@ 38-40
+> Complete the diagram below. Write NO MORE THAN THREE WORDS for each answer.
+!img 87-5-1.png

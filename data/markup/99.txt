@@ -1,0 +1,106 @@
+@@ 1-4
+> Complete the form below. Write NO MORE THAN TWO WORDS AND/ OR A NUMBER for each answer.
+## Rental request
+| Name: | Brook Fields |
+| Age: | {1} |
+| Length of time in Brisbane: | {2} |
+| Present address: | Unit 4, {3} Crescent |
+| Post code: | 5217 |
+| Preferred accommodation: | unit/ apartment with 2 bedrooms and {4} |
+
+@@ 5-10
+> Choose the correct letter A, B or C.
+5. What will keep the apartment cool in summer?
+A air conditioning
+B sea breezes
+C ceiling fans
+6. Brook thinks the kitchen is
+A nice and small
+B nice and modern
+C nice and big
+7. The lounge room floor is
+A wooden
+B tiled
+C carpeted
+8. The rent for the new apartment is
+A $280 per week
+B $300 per week
+C negotiable
+9. Brook will pay the rent by
+A cheque
+B cash
+C direct credit
+10. Which utility is included in the rent?
+A water charges
+B the power bill
+C telephone and internet account
+
+@@ 11-14
+> Complete the sentences below. Write NO MORE THAN TWO WORDS for each answer.
+Many {11} happen around cars.
+Night time travel on {12} should be avoided.
+In the event of a break-down in a lonely place, wait in the car for help from a police car or another {13}
+When being followed, if there is no police station nearby, find an open garage or store or go straight to an {14}.
+
+@@ 15-15
+> Choose the correct letter A, B or C.
+15. Which map shows the correct location of the police station (marked P)?
+!img 99-2-1.png
+A map A
+B map B
+C map C
+
+@@ 16-16
+> Choose the correct letter A, B or C.
+16. When people breathe air which contains oxygen levels of 10%-14% they suffer
+A mental impairment
+B complete collapse
+C loss of physical coordination
+
+@@ 17-20
+> Match the toxic gas in the box to the effects below.
+> Choose your answers from the box and write the letters A-D next to questions 17-20.
+## Toxic gases
+A carbon dioxide
+B nitrogen oxide
+C carbon monoxide
+D hydrogen sulphide
+It hurts the lungs {17}
+It makes you breathe faster {18}
+You cannot see it or smell it {19}
+It numbs the respiratory tract {20}
+
+@@ 21-27
+> Complete the notes below. Write NO MORE THAN THREE WORDS for each answer.
+Research proposal – key elements
+- An effective {21} – keep it brief
+- Abstract – i.e. {22} of my research
+- Introduction and/ or {23} - relevant books and articles – show similarities to my theory but also how it is {24}
+- Methods – work plan: outline {25}; participants, samples etc.
+- Discussion (of {26}) – significance of findings and future use; also any weaknesses
+- {27} – participants’ consent and approval from Ethics Committee
+
+@@ 28-30
+> Complete the summary below. Write NO MORE THAN TWO WORDS for each answer.
+Archie should consider three things: what he wants to {28}; why he wants to do it and how he is going to carry it out. He should pay attention to organization; maintain {29}; and not repeat himself unnecessarily. Correct citation is important as is style. He needs to have a clear sense of direction and reserve details for {30}
+
+@@ 31-36
+> Match the hat color in the box to the descriptions below.
+> Choose your answers from the box and write the letters A-F next to questions 31-36.
+## Hat Color
+A Black
+B Blue
+C Green
+D Red
+E White
+F Yellow
+A creative response – be inventive {31}
+An emotional response – use intuition {32}
+A managerial response – take control {33}
+An optimistic response – be encouraging {34}
+A pessimistic response – be wary {35}
+A rational response – focus on data {36}
+
+@@ 37-40
+> Complete the flow chart below. Write NO MORE THAN TWO WORDS for each answer.
+!img 99-4-1.png

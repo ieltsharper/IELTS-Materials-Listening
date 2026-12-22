@@ -1,0 +1,94 @@
+@@ 1-3
+> Choose the correct letter A, B or C.
+1. How many bottles of wine do you have to buy to get one free?
+A one
+B three
+C four
+2. Which type of wine do David’s friends prefer?
+A French
+B Italian
+C Spanish
+3. What is the price of the champagne?
+A £20
+B £35
+C £25
+
+@@ 4-10
+> Complete the notes below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+## Belluci’s Restaurant
+## Sam’s suggestions:
+Would go best with the Lasagna:
+- {4}
+- {5}
+Other side dishes that Sam mentions:
+- {6} (… with …)
+- {7} (… with …)
+## Customer details
+- Booking made on – 5th August
+- Date when customers will be at the restaurant – {8}
+- Time – 7 pm
+- Number of people – {9}
+- Email address – {10}.com
+- Customer phone number – 014453336451
+- Customer willing to have emails sent to them – Yes
+
+@@ 11-12
+> Choose the correct letter A, B or C.
+11. How did the players hit the ball when the game first launched in the 12th century?
+A wit a bat
+B with a racquet
+C with their bare hand
+12. In the 16th century what kind of people found tennis most appealing?
+A royal families
+B wealthy merchants
+C everyday people
+
+@@ 13-20
+> Complete the table below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+| Tennis player | Year <br> born | Nationality | Number of major <br> titles won | Interesting fact |
+| Bjorn Borg | {13} | Swedish | {14} | Won both Wimbledon and French Open in <br> {15} more than once |
+| Boris Becker | 1967 | German | {16} | The youngest ever male Grand Slam singles <br> champion at {17} months |
+| Pete Sampras | 1971 | American | {18} | He started hitting tennis balls at the age of 3 |
+| Andre Agassi | {19} | American | 8 | His first {20} was in La Quinta |
+
+@@ 21-27
+> Complete the table below. Write NO MORE THAN THREE WORDS for each answer.
+| College conference 2009 | ^^ |
+| Speakers | Administration and organisation |
+| Professor Harman – good at running {21} | Invitations to all speakers have to be typed on the <br> school’s headed paper |
+| Mr. Steve Bishop – {22} among <br> many Universities in England | The photographer will take pictures for the school <br> {25} |
+| Sandra Bolton will give some Drama {23} | The caterers are called {26} |
+| Mr. Max Wallington will give a lecture about <br> Shakespeare | The conference will be in the main college hall and <br> rooms 10, 11, 12 and 13 |
+| Sean O’Brien has done a lot of work in the field of <br> {24} | The date of the next meeting will be on <br> {27} |
+
+@@ 28-30
+> Choose THREE letters A-G.
+What THREE rules given to them by the headmaster do the students have to follow during the conference?
+A make sure they tidy up the hall and rooms after the conference
+B provide cleaners for the conference
+C provide lunch for the speakers
+D make a record of what each student at the conference wants to study at University
+E make a record of what each student at the conference is studying now
+F make a record of all the students who attend the conference
+G help organize the travel arrangements for the speakers
+
+@@ 31-40
+> Complete the notes below. Write NO MORE THAN THREE WORDS for each answer.
+To calculate your Body Mass Index you should first take {31} in kilograms and divide it by your height in meters.
+## Healthy diets
+- It is important to eat starchy foods with fruit and vegetables
+- There are people who {32} that starchy foods are fattening
+- Eat a minimum of {33} of fruit and vegetables a day
+- People tend to eat too much {34} and you only need a certain amount to keep healthy
+- People say that {35} can help protect against heart disease
+- Exercise is good for us because:
+-- It strengthens the heart
+-- It tones our {36}
+-- It is good for the mind
+- We do less exercise because we have domestic {37} to do things for us
+- Adults should do at least {38} moderate intensity physical activity five days a week
+- A physical activity can be:
+-- A lifestyle activity
+-- A {39} activity
+-- Sports
+- Activities that produce {40} on the bones are necessary

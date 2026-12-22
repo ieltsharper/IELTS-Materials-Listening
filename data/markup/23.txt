@@ -1,0 +1,97 @@
+@@ 1-5
+> Complete the notes below. Write NO MORE THAN TWO WORDS.
+# Tauber Insurance Company
+Insurance type: vehicle
+Policy#: {1}
+Make and model: Mazda Marvel
+Engine size: {2}
+Name: Lisa Marie Haethcote
+Date of birth: {3} 1955
+Password: {4}
+Change valuation? Yes
+Reduce value to: $ {5}
+
+@@ 6-10
+> Complete the notes below. Write NO MORE THAN TWO WORDS.
+# Notes to be added to policy
+## Add new driver:
+- Name: Samuel Michaels
+- Age: 28
+- Relationship to main driver: {6}
+## Reason:
+- {7}
+## Client/ new driver to provide:
+- Verified {8} of driver’s licence
+- Clean driving {9}
+## Start date:
+- {10} cover for 2 weeks from today
+- Full cover when paperwork approved
+
+@@ 11-16
+> Complete the sentences below. Write NO MORE THAN TWO WORDS for each answer.
+You can become more confident by using {11}
+More confidence results in better {12}
+A good strategy to build confidence is to get rid of negative memories of mistakes and failures and instead concentrate on {13}
+Frequent {14} of positive imagery is necessary for success.
+Mental positivity is not enough – you also have to act in a confident manner – so {15} is important too.
+Setting and achieving goals results in brain activity that brings about an experience of {16}
+
+@@ 17-20
+> Complete the flow chart below. Write NO MORE THAN TWO WORDS for each answer.
+# Goal Setting
+Set an {17} goal.
+↓
+Decide on incentives.
+↓
+{18} steps along the way.
+↓
+Gather {19}
+↓
+Take the first step.
+↓
+Keep a {20}
+
+@@ 21-23
+> Choose the correct letter A, B or C.
+21. Julia and Bob’s science project is due
+A next week
+B next month
+C next year
+22. All the materials they use must be
+A recycled
+B inexpensive
+C available in the lab
+23. A Cartesian diver was called a devil by some people because
+A they saw it was black
+B they believed in the supernatural
+C they wanted the inventor to be famous
+
+@@ 24-25
+> Choose TWO letters A-E.
+Julia and Bob find some of the items they need
+A in Bob’s pencil case and the recycling bin
+B in the cafeteria and the Resource Centre
+C in the shop and Julia’s locker
+D in Bob’s bag and his pocket
+E in Tara’s packet and on the floor
+
+@@ 26-30
+> Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.
+## Assembly
+Step 1: fold {26} in half
+Step 2: use {27} to secure the ends
+Step 3: attach {28} to diver
+Step 4: fill bottle with water and replace {29}
+Step 5: demonstrate by squeezing and releasing bottle. Compression causes diver to sink because diver becomes {30}
+
+@@ 31-35
+> Answer the questions below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+31. When did Mt. Pinatubo erupt for the first time?
+32. When was the earthquake measuring 7.8 recorded?
+33. When did the experts begin to study Mt. Pinatubo?
+34. What fell on the local villages on 2nd April?
+35. What does a ‘level 5’ alert mean?
+
+@@ 36-40
+> Complete the sentences below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+Several large earthquakes were triggered by the eruption of Pinatubo on 15th June 1991 because of the {36} of the summit. The caldera thus created considerably reduced the height of the mountain. At the same time {37} was passing by and the rain associated with it mixed with the cinders in the air to form a substance called tephra which fell on the {38} of homes causing them to collapse, crushing hundreds of people. During the eruption large amounts of sulphur dioxide gas were emitted, which combined with {39} to make sulphuric acid which was responsible for a great deal of ozone depletion above Antarctica. The overall effect of the cloud from this great eruption was the lowering of {40}

@@ -1,0 +1,108 @@
+@@ 1-6
+> Complete the form below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+# Recruitment Agency
+## Employee record
+Surname: Thompson
+Email: {1} @haught.net
+Employer reference: Name: Jane Foot
+Job: {2} at Bermuda Girls’ School
+Character reference: Name: Monica Carmody
+Relationship: {3} since 1991
+Main occupation: {4}
+Additional qualifications: diploma in {5}
+Can also teach: {6} to GCSE level
+
+@@ 7-10
+> Complete the form below. Write NO MORE THAN THREE WORDS for each answer.
+| Temporary teaching positions | ^^ | ^^ | ^^ |
+| Location | Name | Duration | Notes |
+| City centre | La Salle | 6 month contract | With a view to making position {7} |
+| Near Chelsea | Chelsea Free School | {8} | Teacher absent on {9} |
+| {10} | Cambridge | 6 weeks | Teacher absent on extended sick leave |
+
+@@ 11-15
+> Label the map below. Write the correct letter A-H next to questions 11-15.
+!img 30-11.png
+Christchurch {11}
+Collingwood {12}
+Bluff {13}
+Lewis {14}
+Kaikoura {15}
+
+@@ 16-20
+> Choose the correct letter A, B or C.
+16. From what time onwards will all roads out of Christchurch be closed?
+A 7.30 am
+B 8 am
+C 1 pm
+17. What should passengers who have pre-arranged accommodation in Christchurch do when they disembark from their flight?
+A go to the customer service desk
+B evacuate to the shelters
+C go directly to their hotel
+18. There will be a period of calm weather
+A until 7 pm
+B between 4 and 4.30 pm
+C after 9 pm
+19. What are people travelling by car being advised to do?
+A wait until 9 pm before using the roads
+B drive only before 9 pm
+C avoid travel if at all possible
+20. Coastal towns on the storm-facing side of the island have been affected by
+A strong tornadoes
+B flash flooding
+C power cuts
+
+@@ 21-24
+> Label the diagram below. Write the correct letter A-E next to questions 21-24.
+# Maslow’s hierarchy of needs
+!img 30-21.png
+Physiological needs {21}
+Self-actualisation needs {22}
+Love and belonging needs {23}
+Esteem needs {24}
+
+@@ 25-30
+What need level in Maslow’s hierarchy is the person in each case study at?
+> Write the correct letter A-E next to questions 25-30.
+A Physiological
+B Safety
+C Love and belonging
+D Esteem
+E Self-actualisation
+Case 1 {25}
+Case 2 {26}
+Case 3 {27}
+Case 4 {28}
+Case 5 {29}
+Case 6 {30}
+
+@@ 31-36
+> Label the diagram below. Write NO MORE THAN THREE WORDS for each answer.
+!img 30-31.png
+{31}
+{32}
+{33}
+{34}
+{35} hall
+{36}
+
+@@ 37-40
+> Complete the flow chart below. Write NO MORE THAN THREE WORDS for each answer.
+# The Fukushima Disaster: Sequence of events
+Earthquake strikes
+↓
+Reactors {37} (new source of power now needed for coolant system)
+↓
+Diesel generators powered on
+↓
+Tsunami hits after 50 minutes, {38} sea-wall defences
+↓
+Turbine halls become flooded
+↓
+{39} are disabled
+↓
+Back up battery power in Reactor 1 partially fails
+↓
+Core temperature and pressure inside containment building rise
+↓
+Explosion next day leaves containment building’s roof collapsed; meltdown is {40}

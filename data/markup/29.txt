@@ -1,0 +1,101 @@
+@@ 1-5
+> Complete the table below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+| Main programme Day 1 | ^^ | ^^ |
+| time | place | Activity |
+| 9 am | {1} | Welcome talk by the Director of Studies |
+| 9.30 am |  | Talk by the {2} |
+| 10 am |  | Break |
+| {3} am | Classroom 4 | {4} |
+| 12.30 pm | {5} | Lunch |
+
+@@ 6-10
+> Label the places on the map below. Type the letter from the list on the map (B, C, M, P, R, S or T).
+!img 29-6.png
+{6}
+{7}
+{8}
+{9}
+{10}
+
+@@ 11-20
+> Complete the table below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.
+| Arts centre programme | ^^ | ^^ |
+| Day | Time | Event |
+| {11} | 6.45 pm | Film club |
+| Thursdays | {12} pm | Theatrical productions |
+| Fridays | 8 pm | {13} / traditional music |
+| Saturdays | 8 pm | Pop/ rock |
+| Café/ bar opening hours | ^^ | ^^ |
+| Monday to Friday: 11 am to 3 pm/ 6 pm to 10.30 pm | ^^ | ^^ |
+| Saturdays and Sundays: 11 am to {14} | ^^ | ^^ |
+| Lunch served 12.30 pm to 2 pm | ^^ | ^^ |
+| Light snacks are {15} | ^^ | ^^ |
+| Membership | ^^ | ^^ |
+| Members enjoy reduced price tickets, priority bookings and {16}. It costs just {17} per {18}. To get the discount simply show your {19} at the box office, or for telephone bookings give your {20}. | ^^ | ^^ |
+
+@@ 21-28
+> Complete the notes below. Write NO MORE THAN TWO WORDS AND/ OR A NUMBER for each answer.
+Name: John Evans
+Degree: French with {21}
+Duration of studies: 4 years
+NOTE: {22} months spent in Bruges, Belgium
+## Previous employment 1
+Job: translator for restoration projects
+Organization: {23}
+Duties: liaising between building owners and {24}
+Duration of job: {25} months
+## Previous employment 2
+Job: translator and translation {26}
+Organization: BCFC
+Duties: translation, coordinating translations in other {27}
+Duration of job: {28} months
+
+@@ 29-30
+> Choose the correct letter A, B or C.
+29. John hoped to train as a teacher because
+A he hated working in the bank
+B he wants to return from Paris
+C he has always wanted to
+30. John says living in France improved his
+A French
+B cultural awareness
+C French and cultural awareness
+
+@@ 31-31
+> Choose the correct letter A, B or C.
+31. Which picture shows the instrument described?
+!img 29-31.png
+A picture A
+B picture B
+C picture C
+
+@@ 32-35
+> Complete the table below. Write NO MORE THAN TWO WORDS for each answer.
+| Part | Material | Original or new? |
+| Blowpipe | {32} | New |
+| Air bag | Leather | {33} |
+| Main pipe | {34} | Original |
+| reed | reed | {35} |
+
+@@ 36-40
+> Choose the correct letter A, B or C.
+36. The Kentish pipe can be played
+A in one way only
+B in two ways
+C in several ways
+37. The air bag allows the player to play
+A without pauses
+B for a very long time
+C in many different styles
+38. Music originally written for Kentish pipe
+A is very traditional
+B is very fast
+C no longer exists
+39. Geoffrey will play 17th century music
+A written by his colleagues
+B found by his colleagues
+C adapted by his colleagues
+40. He will also play
+A classic rock tunes
+B a range of modern music
+C some familiar classical pieces

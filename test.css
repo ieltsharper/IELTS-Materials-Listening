@@ -579,3 +579,18 @@
 .qblock .reflist { list-style: none; margin: 8px 0 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
 .qblock .reflist li { padding: 2px 0; line-height: 1.5; }
 .qblock .reflist b { display: inline-block; min-width: 1.6em; }
+
+/* Map or diagram on the left, its answers on the right, so both stay in view. */
+@media (min-width: 900px) {
+  .container:has(.qbody > .qfig) { max-width: 1240px; }
+  .qblock:has(.qbody > .qfig) { display: flow-root; }
+  .qblock:has(.qbody > .qfig) > .qbody { display: contents; }
+  .qblock .qbody > .qfig { float: left; width: 62%; box-sizing: border-box; margin: 0 0 8px; position: sticky; top: 12px; }
+  .qblock .qbody > .qfig img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100vh - 48px); margin: 0 auto; }
+  .qblock .qbody > .qfig ~ *,
+  .qblock:has(.qbody > .qfig) > .astrip { margin-left: calc(62% + 16px); }
+}
+@media (min-width: 900px) {
+  .qblock .qbody > .qfig { top: 80px; }
+  .qblock .qbody > .qfig img { max-height: max(360px, calc(100vh - 130px)); }
+}

@@ -1,5 +1,7 @@
 # Builds index.html, test-<n>.html and data/notes.json from data/markup/<n>.txt and data/keys.json.
 # Run: python -X utf8 -B _generator/build.py
+# Also writes test-<n>-s<k>.html, one section on its own; data/sections.json says where each section starts
+# and ends (seconds) in the test's one recording.
 #
 # Markup:  @@ a-b  starts a group of questions;  "> " instruction;  "# " title;  "## " sub-heading;
 #          "- " / "-- " bullets;  "12. text" a question;  "A text" an option;  "{12}" a gap;
@@ -16,6 +18,7 @@ import inline  # noqa: E402  (puts the answer controls into the questions)
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW_KEYS = json.loads((ROOT / "data" / "keys.json").read_text(encoding="utf-8"))
 NUMBERS = sorted(int(p.stem) for p in (ROOT / "data" / "markup").glob("*.txt"))
+CLIPS = json.loads((ROOT / "data" / "sections.json").read_text(encoding="utf-8"))
 
 # other spellings that are also right: test -> question -> the whole answer as it is marked
 KEY_FIXES = {
@@ -333,13 +336,16 @@ HEAD = """<!DOCTYPE html>
 
 
 def question_book(n, blocks, key):
+    """The questions of each of the four sections."""
     controls = inline.render(blocks, [key[k] for k in sorted(key)])
-    out = []
+    books, out = [], []
     for i, b in enumerate(blocks):
         if b["type"] == "section":
             s = b["n"]
             if s > 1:
                 out.append("</section>")
+                books.append("\n".join(out))
+                out = []
             out.append(
                 f'<section class="qsec" aria-labelledby="sec-h-{s}">'
                 f'<div class="qsec-head"><h3 class="qsection" id="sec-h-{s}">Section {s}'
@@ -351,7 +357,9 @@ def question_book(n, blocks, key):
         body, strip = controls[i]
         out.append(f'<div class="qblock"><h4>{rng}</h4><div class="qbody">{body}</div>{strip}</div>')
     out.append("</section>")
-    return "\n".join(out)
+    books.append("\n".join(out))
+    assert len(books) == 4, n
+    return books
 
 
 def page(n, i, blocks, key, types):
@@ -382,7 +390,68 @@ def page(n, i, blocks, key, types):
     <h2 class="section-title" id="q-title">Listening and questions</h2>
     <div class="track track-sticky"><audio controls preload="none" src="audio/{n}.mp3" aria-label="Recording of Test {n}"></audio></div>
     <div class="qbook" id="qbook">
-{question_book(n, blocks, key)}
+{chr(10).join(question_book(n, blocks, key))}
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="sheet-title">
+    <h2 class="section-title" id="sheet-title">Check your answers</h2>
+    <div class="controls">
+      <button type="button" class="btn-check" id="btn-check">Check answers</button>
+      <button type="button" id="btn-answers">Show answers</button>
+      <button type="button" class="btn-reset" id="btn-reset">Clear all</button>
+    </div>
+    <div class="result" id="result" aria-live="polite" hidden></div>
+    <p class="plain portal-note" id="portal-note" aria-live="polite" hidden></p>
+    <p class="plain hint">Marking ignores capital letters and accepts plurals and the usual alternative answers. If your answer is right but not accepted, press <em>My answer is also right</em> under it.</p>
+  </section>
+</main>
+
+<script id="test" type="application/json">{blob}</script>
+<script src="test.js"></script>
+<script src="ih-annotate.js" data-roots=".qblock" data-skip=".fb, .fbs, .gn, .sec-score"></script>
+</body>
+</html>
+"""
+    )
+
+
+def clock(t):
+    return f"{int(t) // 60}:{int(t) % 60:02d}"
+
+
+def section_page(n, s, book, key, types):
+    start, end = CLIPS[str(n)][s - 1]
+    nums = range(s * 10 - 9, s * 10 + 1)
+    data = {"n": n, "id": f"m{n}", "set": "materials", "section": s, "clip": [start, end], "key": [key[k] for k in nums]}
+    blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    extra = '    <a class="topbar-link" href="./">All tests</a>\n'
+    extra += f'    <a class="topbar-link" href="test-{n}.html">Full test {n}</a>\n'
+    if s > 1:
+        extra += f'    <a class="topbar-link" href="test-{n}-s{s - 1}.html">&larr; Section {s - 1}</a>\n'
+    if s < 4:
+        extra += f'    <a class="topbar-link" href="test-{n}-s{s + 1}.html">Section {s + 1} &rarr;</a>\n'
+    return (
+        HEAD.format(title=f"IELTS Materials · Listening Test {n}, Section {s} – IELTS Harper",
+                    more='  <link rel="stylesheet" href="ih-annotate.css">\n')
+        + _TOPBAR.format(extra=extra)
+        + f"""
+<main class="container">
+  <header>
+    <h1>IELTS Materials &middot; Listening Test {n}, Section {s}</h1>
+    <p class="meta">Questions {nums[0]}–{nums[-1]} · {e(note(types).split(" · ")[s - 1].split(": ", 1)[1])}</p>
+    <div class="instructions">
+      One section on its own. The player starts where this section starts and stops where it ends
+      ({clock(start)} to {clock(end)} of the test recording). Answer in the questions themselves, then press
+      <strong>Check answers</strong> to see your score out of 10.
+    </div>
+  </header>
+
+  <section class="card card-test" aria-labelledby="q-title">
+    <h2 class="section-title" id="q-title">Listening and questions</h2>
+    <div class="track track-sticky"><audio controls preload="none" src="audio/{n}.mp3#t={start}" aria-label="Recording of Section {s}"></audio></div>
+    <div class="qbook" id="qbook">
+{book}
     </div>
   </section>
 
@@ -459,9 +528,11 @@ def main():
         blocks, key, types = test_data(n)
         notes[n] = note(types)
         (ROOT / f"test-{n}.html").write_text(page(n, i, blocks, key, types), encoding="utf-8", newline="\n")
+        for s, book in enumerate(question_book(n, blocks, key), 1):
+            (ROOT / f"test-{n}-s{s}.html").write_text(section_page(n, s, book, key, types), encoding="utf-8", newline="\n")
     (ROOT / "index.html").write_text(index(notes), encoding="utf-8", newline="\n")
     (ROOT / "data" / "notes.json").write_text(json.dumps(notes, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"Built index.html and {len(NUMBERS)} test pages; longest note {max(map(len, notes.values()))} characters.")
+    print(f"Built index.html, {len(NUMBERS)} test pages, {4 * len(NUMBERS)} section pages; longest note {max(map(len, notes.values()))} characters.")
 
 
 if __name__ == "__main__":

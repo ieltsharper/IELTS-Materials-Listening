@@ -459,6 +459,15 @@
   font-size: 0.95rem;
 }
 
+/* two columns fit a phone screen; wider tables scroll */
+.qtable:not(:has(tr > :nth-child(3))) { min-width: 0; }
+@media (max-width: 600px) {
+  .qtable:not(:has(tr > :nth-child(3))) th,
+  .qtable:not(:has(tr > :nth-child(3))) td { padding: 6px; }
+  .qtable:not(:has(tr > :nth-child(3))) .gapfield { display: flex; }
+  .qtable:not(:has(tr > :nth-child(3))) .gap-in { flex: 1 1 5em; width: 100%; max-width: 9.5em; }
+}
+
 .qtable th,
 .qtable td {
   padding: 8px 10px;

@@ -93,11 +93,11 @@ Theoretical T
 Analytical A
 Journalistic J
 How does Dr. Richardson describe each of the following?
-## Assignments Description
-Set exercises {26}
-Assignment 1 {27}
-Assignment 2 A
-Assignment 3 {28}
+| Assignments | Description |
+| Set exercises | {26} |
+| Assignment 1 | {27} |
+| Assignment 2 | A |
+| Assignment 3 | {28} |
 
 @@ 29-29
 > Choose the correct answer.
